@@ -1,0 +1,362 @@
+/* Global Styling */
+body {
+    font-family:'Roboto', sans-serif;
+    padding: 0;
+    margin: 0;
+    font-size: 17.6px;
+}
+*{
+    box-sizing: border-box;
+}
+header{
+    text-align: center;
+}
+
+/* styling the navigation */
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px 0 20px;
+    align-items: center;
+    background-color:#e9c3e6;
+}
+
+.logo{
+    font-family:'Sail', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+ul {
+    display: flex;
+    gap: 40px;
+}
+
+li {
+    list-style: none;
+}
+.active{
+    background-color: #95c11f;
+    color:black;
+    padding: 10px;
+    border-radius: 5px;
+
+}
+
+li > a:hover{
+    color:white;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Home Page hero section */
+.hero {
+    background-image: url("../images/general/general7.jpg");
+    background-size:cover;
+    background-position: center;
+
+    text-align: center;
+    color:#a81919;
+    padding: 100px 20px;
+}
+
+/* Main heading */
+.hero h1 {
+    font-size: 40px;
+}
+
+/* Welcome message */
+.hero p{
+    font-size: 20px;
+}
+.index-text p{
+    text-align:center;
+    padding: 5px;
+}
+
+/* Featured section */
+.feature {
+    text-align: center;
+    padding: 30px;
+}
+
+.feature img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.feature h2 {
+    color: #95c11f;
+}
+
+/* Styles the link as a button */
+.button {
+    display: inline-block;
+    background-color: #a81919;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color:#95c11f;
+}
+
+/* Plan your Visit layout and styling */
+
+.header {
+    color: #95c11f;
+}
+
+.visit-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+.visit-hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.visit-hero img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.visit-hero div {
+    flex: 1;
+}
+
+.info-columns {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+.facilities {
+    text-align: center;
+}
+
+.facilities h3 {
+    color: #95c11f;
+}
+
+/* Styles each information box */
+.info-box {
+    flex: 1;
+    background-color:#95c11f;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.info-box h3 {
+    color:#274b9b;
+}
+
+.info-box h4 {
+    color:#274b9b;
+}
+
+.info-box p{
+    color:black;
+}
+
+/* Petting Zoo and Activities layout */
+.animal-header h2{
+    color: #5f935d;
+
+}
+
+
+.animals-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+.animals {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px;
+}
+
+.animals img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.animals h3 {
+    color: #5f935d;
+}
+
+.feeding {
+    align-items: center;
+    padding-left: 35px;
+}
+
+.feeding h3 {
+    color: #5f935d;
+}
+
+/* Image gallery layout */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 30px;
+    
+}
+
+.gallery img {
+    width: 32%;
+    border-radius: 10px;
+}
+
+.playpark {
+    display: flex;
+    align-items: center;
+    gap:30px;
+    padding: 30px;
+}
+
+.playpark img {
+    width: 40%;
+    border-radius: 10px;
+}
+
+.playpark h3 {
+    color: #5f935d;
+}
+
+/* Places the cards in a row */
+.shop-header h2{
+    color: #274b9b;
+}
+
+.shop-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1800px;
+    margin: 0 auto;
+}
+
+.shop-text{
+    text-align: center;
+}
+
+.support{
+    padding-left: 30px;
+}
+.support h3{
+    color: #274b9b;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+}
+
+/* Styles each card */
+.card {
+    flex: 1;
+    text-align: center;
+    background-color: #95c11f;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card p{
+    color: black;
+}
+
+.card h3 {
+    color:#274b9b;
+}
+
+/* Cafe Page: Image and text beside each other */
+.cafe-header{
+    color: #a81919;
+}
+
+.cafe-main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 1800px;
+
+    margin: 0 auto;
+}
+.cafe {
+    display: flex;
+    align-items: right;
+    gap: 30px;
+    padding: 30px;
+   
+}
+
+.cafe h3{
+    color: #274b9b;
+}
+
+.cafe ul {
+    color: #95c11f;
+}
+
+.cafe li{
+    color: #a81919;
+}
+
+.cafe img {
+    width: 40%;
+    border-radius: 10px;
+    display: flex;
+}
+
+.cafe div {
+    flex: 1;
+}
+/* Footer Styling */
+
+footer {
+    background-color:#e9c3e6;
+    color:black;
+    padding: 20px;
+}
+
+/* Place the two footer sections side by side */
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Styles the headings inside the footer */
+footer h3 {
+    color: #274b9b;
+}
+
+/* Centres the copyright information */
+.copyright {
+    text-align: center;
+    border-top: 1px solid #666;
+    margin-top: 20px;
+    padding-top: 10px;
+}
